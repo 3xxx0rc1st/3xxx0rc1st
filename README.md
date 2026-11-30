@@ -28,7 +28,7 @@ I prefer building things, breaking them (intentionally, most of the time), and f
 | Project | Description | Stack |
 |:--|:--|:--|
 | [aquash](https://github.com/3xxx0rc1st/aquash) | Terminal aquarium with an embedded interactive shell and VT emulator | C, POSIX, PTY |
-| [overlay-mesh-net](https:/github.com/3xxx0rc1st/overlay-mesh-net) | Experimental overlay networking lab with NAT, relays and DPI simulation | Linux, Docker, Networking |
+| [overlay-mesh-net](https://github.com/3xxx0rc1st/overlay-mesh-net) | Experimental overlay networking lab with NAT, relays and DPI simulation | Linux, Docker, Networking |
 
 ### `$ cat tech-stack.txt`
 
