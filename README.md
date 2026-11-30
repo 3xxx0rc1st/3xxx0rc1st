@@ -34,7 +34,7 @@ I prefer building things, breaking them (intentionally, most of the time), and f
 
 **Languages & scripting**
 
- ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=3xxx0rc1st&layout=compact)
+ ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=3xxx0rc1st&layout=compact&theme=dark_github)
 
 **Systems & infrastructure**
 
