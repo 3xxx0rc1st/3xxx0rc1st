@@ -34,7 +34,7 @@ I prefer building things, breaking them (intentionally, most of the time), and f
 
 **Languages & scripting**
 
-`C` `Bash` `Python`
+ ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=3xxx0rc1st&theme=tokyonight)
 
 **Systems & infrastructure**
 
