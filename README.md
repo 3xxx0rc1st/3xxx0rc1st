@@ -38,7 +38,7 @@ I prefer building things, breaking them (intentionally, most of the time), and f
 
 **Systems & infrastructure**
 
-`Gentoo Linux` `OpenWrt` `Docker` `Kubernetes`
+`Gentoo Linux` `OpenWrt` `Docker` `Kubernetes` `Ansible`
 
 **Networking**
 
